@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these symbolic verification scripts, please cite the repository and companion preprints below."
+title: "Symbolic Verification for Geometric Waveframe (Q) Magnetohydrodynamics"
+type: software
+license: MIT
+repository-code: "https://github.com/nathanfelipe/geometric-q-mhd-symbolic"
+authors:
+  - family-names: "Felipe Nathan"
+    given-names: "de Oliveira Lopes"
+    # orcid: "https://orcid.org/0000-0002-1290-2621"
+references:
+  - type: article
+    title: "Differential-Geometric Formulation of Magnetohydrodynamic Waveframe (Q) Variables, Alfvén Spectral Projectors, and Surface-Wave Jump Geometry"
+    doi: "10.5281/zenodo.25823875"
+    authors:
+      - family-names: "Felipe Nathan"
+        given-names: "de Oliveira Lopes"
+  - type: article
+    title: "Applications of Geometric Waveframe (Q) Magnetohydrodynamics: Kink-Alfvén Cross-Coupling, Analytical Uniturbulence, Cylindrical Flux-Tube Curvature, and Energy-Orthogonal Spacecraft Diagnostics"
+    doi: "10.5281/zenodo.25824990"
+    authors:
+      - family-names: "Felipe Nathan"
+        given-names: "de Oliveira Lopes"
