@@ -1,3 +1,5 @@
+[![Symbolic Verification](https://github.com/nathanfelipe/geometric-q-mhd-symbolic/actions/workflows/verify.yml/badge.svg)](https://github.com/nathanfelipe/geometric-q-mhd-symbolic/actions/workflows/verify.yml)
+
 # Symbolic Verification for Geometric Waveframe ($Q$) Magnetohydrodynamics
 
 Standalone Python (`SymPy`) symbolic verification suite for **Papers I and II** of our research programme on coordinate-free differential-geometric waveframe ($Q^\pm = u \pm \alpha B$) magnetohydrodynamics:
