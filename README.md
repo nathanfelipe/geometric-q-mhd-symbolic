@@ -3,12 +3,12 @@
 Standalone Python (`SymPy`) symbolic verification suite for **Papers I and II** of our research programme on coordinate-free differential-geometric waveframe ($Q^\pm = u \pm \alpha B$) magnetohydrodynamics:
 
 - **Paper I (Foundations):** *Differential-Geometric Formulation of Magnetohydrodynamic Waveframe ($Q$) Variables, Alfvén Spectral Projectors, and Surface-Wave Jump Geometry* — Zenodo: [10.5281/zenodo.25823875](https://doi.org/10.5281/zenodo.25823875)
-- **Paper II (Applications):** *Applications of Geometric Waveframe ($Q$) Magnetohydrodynamics: Kink–Alfvén Cross-Coupling, Analytical Uniturbulence, Cylindrical Flux-Tube Curvature, and Energy-Orthogonal Spacecraft Diagnostics* — Zenodo: [10.5281/zenodo.25824990](https://doi.org/10.5281/zenodo.25824990)
+- **Paper II (Applications):** *Applications of Geometric Waveframe (Q) Magnetohydrodynamics: Kink–Alfvén Cross-Coupling, Analytical Uniturbulence, Cylindrical Flux-Tube Curvature, and Energy-Orthogonal Spacecraft Diagnostics* — Zenodo: [10.5281/zenodo.25824990](https://doi.org/10.5281/zenodo.25824990)
 
 ## Contents
 
 1. **`verify_Q_manuscript.py` (verifies Paper I):**
-   - Solenoidal waveframe constraint $\operatorname{div} q = q(\ln\alpha)$, mass-weighted divergence $\operatorname{div}_m$, and waveframe continuity Eq. (2.14) of Van Doorsselaere et al. (2024, *J. Plasma Phys.* **90**, 905900113).
+   - Solenoidal waveframe constraint ${div} q = q(\ln\alpha)$, mass-weighted divergence $div_m$, and waveframe continuity Eq. (2.14) of Van Doorsselaere et al. (2024, *J. Plasma Phys.* **90**, 905900113).
    - Leibniz rescaling connection for $\lambda = \alpha\sqrt{\mu\rho}$ and exact algebraic equivalence between our compact geometric evolution equation and VMSG24 Eq. (2.26) for both $s = \pm 1$.
    - Energy self-adjointness of the $7\times 7$ linearized MHD principal symbol $\mathsf{A}(k)$, solenoidal constraint kernel, Alfvén projectors $\mathsf{P}_{\mathrm{par/anti}}$, and spectral selection of $\lambda = 1$.
    - Hypersurface transverse $Q$-splitting and exact cold-MHD ($k_y \neq 0$) / incompressible Dirichlet-to-Neumann surface Alfvén dispersion relation.
