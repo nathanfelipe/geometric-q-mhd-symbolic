@@ -15,7 +15,7 @@ Standalone Python (`SymPy`) symbolic verification suite for **Papers I and II** 
 
 2. **`verify_applications_paper.py` (verifies Paper II):**
    - **Section 2 (Kink–Alfvén Coupling):** Waveframe transition matrix ($\gamma_{kA} = \frac{1}{2}(1 - \lambda_k^{-1})$) and strict convex-hull bounds $V_{Ai} < v_{\mathrm{ph},+} < V_{Ae}$ for arbitrary positive driving wavenumbers/frequencies.
-   - **Section 3 (Analytical Uniturbulence):** Detuning parameters $\eta_i = (\zeta - 1)/(2\zeta) > 0$, $\eta_e = -(\zeta - 1)/2 < 0$, boundary jump $\llbracket\eta\rrbracket_\Sigma = -(\zeta^2 - 1)/(2\zeta)$, and quadratic self-advection coefficients.
+   - **Section 3 (Analytical Uniturbulence):** Detuning parameters $\eta_i = (\zeta - 1)/(2\zeta) > 0$, $\eta_e = -(\zeta - 1)/2 < 0$, boundary jump $[ \eta ]\Sigma = -(\zeta^2 - 1)/(2\zeta)$, and quadratic self-advection coefficients.
    - **Section 4 (Curved Cylindrical Flux Tubes):** Cylindrical Bessel/modified-Bessel bulk PDE, Dirichlet-to-Neumann boundary operator at $r = R$, and thin-tube ($k_z R \to 0$) logarithmic dispersion $z K_1'(z)/K_1(z) = -1 + z^2(\ln(z/2) + \gamma_{\mathrm{EM}}) + \mathcal{O}(z^4\ln^2 z)$.
    - **Section 5 (Six-Mode Spacecraft Projectors):** Sparse $4\times 4$ magnetoacoustic symbol $\mathsf{A}_{\mathcal{M}}(k)$, polynomial divisibility of eigenvectors, normalization $\mathcal{N}(c_\phi)^2$, modal Alfvén ratio $r_A(c_\phi)$, universal equipartition $|v|^2 = |h|^2 + r^2$, and $7\times 7$ resolution of the identity to $10^{-25}$ precision.
 
